@@ -9,13 +9,16 @@ Give your Claude this folder before you ask it anything about the project:
 > Read every note in `team_context/`, starting with `00 START HERE.md`. Treat it as the shared project context.
 > Follow the rules in `07 Rules and workflow.md`. Be critical, check claims against the data, and say when you are unsure.
 
-## The situation in five lines
-- On the 13_44 practice ranking (WS9, 1 Dec) we were **8th of 14** (weighted score 45).
+## The situation in six lines
+- **WS8 is submitted** (29 Nov, one page): see [[Instructions ws8 (submitted)]] and the page itself,
+  [[GASS_WS8_Report_Sixth_Sense-1.pdf]].
+- On the 13_44 practice ranking (WS9, 1 Dec) we were **8th of 14** (weighted score 45): [[03 Metrics, WS8 result and WS9 ranking]].
 - Our safety numbers are perfect (0 dangerous fills, RMSdev 0 g), but so are most teams' on dangerous fills.
 - **Push F3 is our whole gap** (0.36, rank 12; leaders 0.50–0.54). The cause is reading coverage: we trust the tare on
-  about 1 in 5 bottles where a human can read it.
+  about 1 in 5 bottles where a human can read it: [[04 Flaws and root causes]].
 - The final ranking is on the test recording **13_32** (report 6 Dec, podium 8 Dec). It has not been run yet.
-- A newer reader (print-line detector + RapidOCR + camera vote) exists and fills 72% more bottles on held-out tests.
+- A newer reader (print-line detector + RapidOCR + camera vote) exists and fills 72% more bottles on held-out tests:
+  [[01 Project and pipeline]].
 
 ## Notes
 1. [[01 Project and pipeline]]: the task, the recordings, the pipeline steps, the two readers
@@ -26,6 +29,10 @@ Give your Claude this folder before you ask it anything about the project:
 6. [[06 Open questions for the lecturer]]: what we still need answered
 7. [[07 Rules and workflow]]: honesty, privacy, git workflow, how to report numbers
 8. [[08 Where things are]]: scripts, files, models, runbook
+
+## Assignment instructions in this vault
+[[Instructions for ws1 (submitted)]] · [[Instructions for ws2 (submitted)]] · [[Instructions ws4 (submitted)]] ·
+[[Instructions ws8 (submitted)]]. (ws5 and ws6 stay local only: they contain private OneDrive links.)
 
 ## What is NOT in this folder (on purpose)
 No Primagaz images or video, no logfile values per bottle, no lecturer slides, no personal assignments.

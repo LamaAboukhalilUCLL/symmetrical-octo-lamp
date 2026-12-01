@@ -11,6 +11,8 @@ Back to [[00 START HERE]].
   Lowest score wins.
 
 ## Our WS8 numbers on 13_44 (current reader, classifier `loro_no1344` at 0.3, Lama's laptop, commit `bcd4b91`)
+Submitted on 29 Nov: [[GASS_WS8_Report_Sixth_Sense-1.pdf]] (task: [[Instructions ws8 (submitted)]]).
+
 | | As reported (156 rows) | Corrected (154 bottles in the video) | Push every bottle |
 | --- | --- | --- | --- |
 | Dangerous fills | 0 | 0 | 0 |
@@ -51,3 +53,7 @@ The last scores are partly cut off in the photo of the slide.
 50–53 fills, F3 0.355–0.361, RMSdev 25 g, 0 dangerous, 6 of 7 operator pushes caught. It fills twice as many bottles,
 but F3 stays flat because it also fills one operator push that has no visible reason (one missed push costs about
 0.06 F3 here). Over all 5 recordings it is clearly better: see [[01 Project and pipeline]].
+
+## Related
+[[04 Flaws and root causes]] (why F3 is low) · [[05 Data facts and what-if ceilings]] (F3 arithmetic and ceilings) ·
+[[02 Timeline and lecturer feedback]] (WS8 and WS9 in the timeline) · [[06 Open questions for the lecturer]]

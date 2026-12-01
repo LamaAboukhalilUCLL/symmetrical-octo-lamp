@@ -52,6 +52,10 @@ tare not trusted. Otherwise fill to tare + 15 kg. A tare is trusted when at leas
 | How | EasyOCR on whole-bottle crops shrunk to 640 px, back + front cameras | print-line detector finds the text line, RapidOCR reads it at full resolution |
 | Trust rule | 2 crops agree | 2 cameras agree + no crop disagrees |
 | Held out, 5 recordings, classifier off | 107 fills, 1 tare > 0.5 kg off, 4 of 5 recordings pass | 184 fills, 0 tares off, 0 dangerous, 5 of 5 pass |
-| Known bug | cannot parse a tare with two decimals | handles it |
+| Known bug | cannot parse a tare with two decimals ([[04 Flaws and root causes]]) | handles it |
 
 Runbook for 13_32: `docs/RUN_13_32.md` in the repo.
+
+## Related
+[[03 Metrics, WS8 result and WS9 ranking]] (how it scored) · [[04 Flaws and root causes]] (what is wrong with it) ·
+[[05 Data facts and what-if ceilings]] (the measurements) · [[08 Where things are]] (where the code and files are)

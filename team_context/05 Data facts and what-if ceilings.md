@@ -61,3 +61,7 @@ Each row fixes one problem perfectly with the logfile truth. These are upper bou
 ## F3 arithmetic on 13_44 (7 operator pushes, all caught)
 F3 = 10·P·R / (9·P + R) with P = 7 / pushed. 24 fills → 0.36 · 50 fills → ~0.41 · 85 fills → ~0.53 ·
 100 fills → ~0.59. Missing one operator push costs ~0.06.
+
+## Related
+[[04 Flaws and root causes]] (what these facts mean) · [[03 Metrics, WS8 result and WS9 ranking]] (the metric
+definitions) · [[06 Open questions for the lecturer]] (questions these facts raise)

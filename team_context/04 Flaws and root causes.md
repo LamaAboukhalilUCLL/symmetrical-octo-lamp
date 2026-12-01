@@ -57,3 +57,8 @@ about 85. That gap is our F3 rank 12, and F3 counts double.
 - No dangerous fills; every trusted tare exact; same result on two machines.
 - Honest tests: every model tested on recordings it never saw; settings frozen before the test.
 - The new reader exists and fills 72% more bottles on held-out recordings with 0 dangerous fills.
+
+## Related
+[[03 Metrics, WS8 result and WS9 ranking]] (the ranking these flaws explain) · [[05 Data facts and what-if ceilings]]
+(the numbers) · [[06 Open questions for the lecturer]] (what we need answered before fixing) ·
+[[01 Project and pipeline]] (the steps involved) · [[07 Rules and workflow]] (rules any fix must respect)

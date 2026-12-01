@@ -10,3 +10,7 @@ Back to [[00 START HERE]]. Write the answer and the date next to each question o
 | 4 | Is a tare error of 100–300 g acceptable, as long as no bottle gets more than 500 g too much? Is rounding a two-decimal tare to 0.1 kg fine? | decides how strict the tare trust rule must be | |
 | 5 | May we use the top camera, and does 13_32 come with it? | the top view shows the year on many bottles | |
 | 6 | 13_32: does it come with a logfile, what exactly do we deliver (results.xls format, one row per bottle seen?), and what is the recording date (which years count as expired)? | the 13_32 run and report | |
+
+## Related
+[[04 Flaws and root causes]] (where each question comes from) · [[05 Data facts and what-if ceilings]] (the numbers
+behind them) · [[02 Timeline and lecturer feedback]] (earlier answers from the lecturer)

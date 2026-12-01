@@ -33,6 +33,12 @@ Key merged PRs (Nov 2026): #121 ranking criteria + scorecard · #122 WS8 benchma
 - New reader (camera vote): `results/19_inspect/<rec>/ocr_band7_min1usc2a.csv`
 
 ## Other material
-- Course vault (this Obsidian vault): lecturer slides and our submitted reports stay local (not in git).
+- Our WS8 submission (no images, so it is in git): [[GASS_WS8_Report_Sixth_Sense-1.pdf]] in
+  `assignments/group_assignments/ws8/`, with the task in [[Instructions ws8 (submitted)]].
+- Course vault (this Obsidian vault): lecturer slides and our earlier report PDFs stay local (not in git: they
+  contain bottle images).
 - Text labels for the print-line reader: a pack of 312 print-line boxes (built 29 Nov) for Mikheil to type, used to
   score and train a better reader. Status: ask Lama.
+
+## Related
+[[01 Project and pipeline]] (what each script does) · [[07 Rules and workflow]] (what may go in git)

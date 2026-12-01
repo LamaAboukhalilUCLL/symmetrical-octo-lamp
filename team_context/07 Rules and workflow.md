@@ -32,3 +32,7 @@ Back to [[00 START HERE]]. These apply to every teammate and to every Claude wor
 - Give it this folder first ([[00 START HERE]]).
 - Ask it to be critical and to check claims against files, not memory.
 - Ask it to label every number with machine, commit and weights, and to keep Primagaz data local.
+
+## Related
+[[08 Where things are]] (files and scripts) · [[01 Project and pipeline]] (what the rules apply to) ·
+[[04 Flaws and root causes]] (why the rules matter)
