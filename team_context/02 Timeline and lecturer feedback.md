@@ -13,6 +13,18 @@ Back to [[00 START HERE]]. Lecturer comments come from the PDFs we got back (ann
 | 8 | Official metrics; test the current version on 13_44; 3 numbers + brief deltas; **max 1 page** ([[Instructions ws8 (submitted)]]) | **Submitted 29 Nov**, 1 page ([[GASS_WS8_Report_Sixth_Sense-1.pdf]]): 0 dangerous, F3 0.359, RMSdev 0 g; new reader as the improvement; ranking criteria since WS6 | (see WS9) |
 | 9 (1 Dec) | Practice ranking on 13_44; 13_32 released | – | Ranking "for what it is worth": we are 8th of 14 ([[03 Metrics, WS8 result and WS9 ranking]]). **Only 154 bottles are in the 13_44 video**; teams that reported 156 did not compare what their algorithm saw with the video. "Compare what the algorithm did vs what is in the video." Our follow-up: [[04 Flaws and root causes]], [[06 Open questions for the lecturer]] |
 
+## WS9 class notes (1 Dec, taken by Lina)
+- The real test is unseen data: 13_32. **Do not fine-tune on 13_32 and do not iterate over it** (it would become a
+  validation set).
+- Measure against the actual value: RMSdev shows how far you are from it. Be critical of a "lazy" model.
+- "Lazy reference pusher" for Primagaz = push everything (no ground truth needed): the reference for F3.
+- Presentation: **two clearly separate parts, one for the client and one for the lecturer**; show **who focused on
+  what**, so the lecturer can ask the right person.
+- **Make a video of your results on the test videos**; everyone must be able to rerun it reproducibly.
+- **Zoom in on the weak spots** to show where improvement is possible.
+- **GitHub issues count for points:** use them and keep them up to date. **Keep README.md updated.**
+- Plan that follows from this: [[09 Plan to 6 December]].
+
 ## Deadlines ahead
 - **6 Dec:** report on 13_32 performance.
 - **8 Dec:** podium (final ranking, on 13_32).
