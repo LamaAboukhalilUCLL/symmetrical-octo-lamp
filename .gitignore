@@ -1,0 +1,19 @@
+# Only the team notes and the assignment instructions may go to GitHub.
+# Never: Primagaz videos or images (root/, dashboard videos), logfiles, lecturer slides, our report PDFs (they contain
+# bottle images), personal assignments, Obsidian workspace files.
+/*
+!/.gitignore
+!/team_context/
+/team_context/**/*.png
+/team_context/**/*.jpg
+/team_context/**/*.jpeg
+/team_context/**/*.mp4
+/team_context/**/*.pdf
+!/assignments/
+/assignments/**
+!/assignments/group_assignments/
+!/assignments/group_assignments/**/
+!/assignments/group_assignments/**/*.md
+# These two contain links to UCLL OneDrive folders with dashboard videos (Primagaz footage): keep them out.
+/assignments/group_assignments/ws5/Instructions ws5 (submitted).md
+/assignments/group_assignments/ws6/Instructions ws6 (submitted).md
