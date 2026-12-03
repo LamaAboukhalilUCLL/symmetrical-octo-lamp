@@ -30,6 +30,7 @@ Give your Claude this folder before you ask it anything about the project:
 7. [[07 Rules and workflow]]: honesty, privacy, git workflow, how to report numbers
 8. [[08 Where things are]]: scripts, files, models, runbook
 9. [[09 Plan to 6 December]]: the 8 points, every task with hours and people, the gate, the timeline
+10. [[10 Tare task guide (issue 133)]]: step-by-step guide for the tare work (the main F3 lever)
 
 ## Assignment instructions in this vault
 [[Instructions for ws1 (submitted)]] · [[Instructions for ws2 (submitted)]] · [[Instructions ws4 (submitted)]] ·

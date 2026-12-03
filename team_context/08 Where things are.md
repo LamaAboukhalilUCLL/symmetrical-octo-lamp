@@ -37,8 +37,8 @@ Key merged PRs (Nov 2026): #121 ranking criteria + scorecard · #122 WS8 benchma
   `assignments/group_assignments/ws8/`, with the task in [[Instructions ws8 (submitted)]].
 - Course vault (this Obsidian vault): lecturer slides and our earlier report PDFs stay local (not in git: they
   contain bottle images).
-- Text labels for the print-line reader: a pack of 312 print-line boxes (built 29 Nov) for Mikheil to type, used to
-  score and train a better reader. Status: ask Lama.
+- Text labels for the print-line reader: a pack of 312 print-line boxes (built 29 Nov) to type, used to score and
+  train a better reader. Not the CVAT boxes. Task 1.0 in [[09 Plan to 6 December]]; get the pack from Lama privately.
 
 ## Related
 [[01 Project and pipeline]] (what each script does) · [[07 Rules and workflow]] (what may go in git)

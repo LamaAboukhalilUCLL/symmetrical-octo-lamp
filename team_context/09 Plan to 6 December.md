@@ -34,6 +34,7 @@ On all 5 recordings, each scored with choices made on the other 4:
 | ID | Task | Hours | People | Before freeze? |
 | --- | --- | --- | --- | --- |
 | P0 | Shared test bench: one command → table per recording | 3–4 | 1 | yes, first |
+| 1.0 | Type the text of the 312 print-line boxes (pack ready) | 1 | 1–2 | yes, first |
 | 1.1 | Tare agreement options (tolerance, lowest/median, cameras) | 3 | 1 | yes |
 | 1.2 | Run the tare grid on 5 recordings, choose on 4 / score the 5th | 2 | 1 | yes |
 | 1.3 | Look at every new fill with error > 100 g (crops) | 2 | 1–2 | yes |
@@ -79,6 +80,14 @@ Total ≈ 75 hours: about 15 hours per person.
   commit and weights. **Hours 3–4 · 1 person.**
 
 ## 1 · Tare (main F3 lever)
+Step-by-step guide with the exact rule, tests and commands: [[10 Tare task guide (issue 133)]].
+
+**1.0 Type the print-line text.** Not the CVAT job (that drew the boxes and trained the detector). Lama has a pack
+of 312 small images, one per labelled box (print line, date stamp, tare plate), with `boxes.csv` and a how-to: type
+exactly the text you see, `?` for an unreadable character. It lets us score each OCR reader per character (1.4).
+The pack holds bottle images: get it from Lama privately (USB / direct transfer), never via cloud or Discord, and
+send back only `boxes.csv`. *Done when:* all 312 rows filled. **1 h · 1–2 people** (split the rows).
+
 **1.1 Tare agreement options.** Today two readings must be identical. Add options, default = today:
 agreement tolerance 0 / 0.1 / 0.2 / 0.3 kg; value used when readings differ: lowest or median (lowest = safe: a too-low
 tare underfills, a too-high tare overfills); minimum cameras 1 or 2. Unit tests. *Done when:* options exist, defaults
@@ -94,7 +103,7 @@ test case. **2 h · 1–2 people** (one runs, one looks).
 
 **1.4 Reader comparison on typed boxes.** With the 312 typed print-line boxes: score RapidOCR today vs a stronger
 recognition model and filter variants: exact tare, exact year, character error rate. *Done when:* table + chosen
-reader. **4 h · 1 person.** Depends on the typed CSV.
+reader. **4 h · 1 person.** Depends on 1.0.
 
 **1.5 Rerun the best reader.** Only if 1.4 beats today: rerun 36 on the 5 recordings with held-out detectors, then
 1.2 again. **1 h + compute · 1 person.** Same machine and CPU/GPU setting as the 13_32 run.
