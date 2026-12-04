@@ -109,6 +109,8 @@ reader. **4 h · 1 person.** Depends on 1.0.
 1.2 again. **1 h + compute · 1 person.** Same machine and CPU/GPU setting as the 13_32 run.
 
 ## 2 · Unreadable years
+Step-by-step guide with numbers, cause codes and the review script: [[11 Unreadable years guide (issue 134)]].
+
 **2.1 Visual audit (analysis only, never a rule).** Sample about 15 bottles per recording whose year the lecturer
 marked `?`: is a year visible in any camera (including the top view)? Note where. Two people label separately, then
 compare. *Done when:* counts per recording (readable / not), agreement between the two labellers.
