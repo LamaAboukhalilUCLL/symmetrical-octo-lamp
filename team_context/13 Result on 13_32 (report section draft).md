@@ -91,6 +91,17 @@ the logfile has 120 rows, the last 4 have no bottle in the video and are not sco
    FAIL) and one operator push was filled. More frames of the same bottle add more misreads than agreements: the
    bottleneck is the reader itself, not the amount of evidence. This supports point 2 (a reader trained on our print).
    The frozen version stays the best; 13_32 was not scored again.
+5. **Tried after the test (dev only, 12 Dec): why the tare rule is strict.** The biggest tare reason on dev is ONE
+   disagreeing reading blocking a tare that many readings agree on (86 good bottles). Looser rule: the largest group of
+   ≥ 4 agreeing readings wins, even if another reading disagrees. Result: mean F3 **0.600** and **304 fills** (frozen
+   0.567, 232), but **1 dangerous fill** (also at ≥ 5 and ≥ 6 readings) and a tare 5.8 kg off (even at ≥ 8). Both
+   checked against the lecturer's AND Primagaz's tare, which agree:
+   - 13_44: the reader read a "0" as an "8" on 7 photos (5 back-right, 2 back-left): tare 8 kg too high. The only
+     disagreeing photo had the true tare. Majority rule = 8 kg too much gas; our rule pushes the bottle.
+   - 13_15: the back-right camera read the **neighbouring bottle** on 11 photos: the step 11 line-stop error (#131).
+   **So "no reading disagrees" is what stops a repeated misread and a camera looking at the wrong bottle.** This is the
+   best argument for the slides: we could fill 30 % more bottles, but not safely. Slide figure 4
+   (`4_why_the_tare_rule_is_strict_dev.png`). Bench `posttest_majority_tare` (branch `posttest-experiments`).
 
 ## One line for the slides
 
