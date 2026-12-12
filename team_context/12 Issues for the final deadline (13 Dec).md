@@ -137,5 +137,26 @@ push/fill, the push reason, tare and year from step 34's results; check on one d
 itself is made on Lama's laptop after the run.
 **Done when:** the app opens from a fresh clone and shows the decision per bottle; PR merged.
 
+## I10 · After the test: is corrosion on the guard ring a real push signal? (dev recordings only)
+**Labels:** analysis, report · **Suggested:** 2 people (e.g. Mikheil + Mylene) · **Estimate:** 1 to 1.5 h ·
+**Needs:** the dev crops (Mikheil's pack) and the logfiles; never 13_32.
+
+**Why:** on 13_32 we filled 3 bottles the operators pushed, although we read their tare and year exactly right and the
+lecturer labelled them "ok". Two of the three show rust / peeling paint on the guard ring. If that is a real operator
+reason, the dev recordings should show it too. This is post-test work: it goes in the report section "After the test
+(not part of the 13_32 score)" and never changes the 13_32 number.
+
+**Steps**
+1. List the dev operator pushes with no visible reason in the labels (year valid, not visually NOK): 24 bottles over
+   the 5 recordings ([[05 Data facts and what-if ceilings]]). Add a comparison group: 10 random operator-filled
+   bottles per recording (50), fixed seed, mixed into the same list so labellers don't know which is which.
+2. Each labeller alone, per bottle, looks at the crops of all 3 cameras: `rust_on_guard` yes / no / unsure,
+   `other_damage` yes / no, note. Do not look at the operator's decision while labelling.
+3. Compare the two labellers (agreement), then count: rust among the 24 unexplained pushes vs among the 50 fills.
+4. Post the counts only in the issue. If rust is clearly more frequent among the pushes, that is the evidence for
+   "a corrosion check on the guard ring" as a next step; if not, say so.
+
+**Done when:** the counts and the agreement are in the issue and in the report's post-test section.
+
 ## Related
 [[09 Plan to 6 December]] (the earlier plan) · [[10 Tare task guide (issue 133)]] · [[11 Unreadable years guide (issue 134)]]
