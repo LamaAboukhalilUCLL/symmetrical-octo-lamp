@@ -74,6 +74,12 @@ the logfile has 120 rows, the last 4 have no bottle in the video and are not sco
    fill), estimated at several days.
 3. Ceiling analysis on dev: perfect year reading alone → 0.552, perfect tare → 0.590, both → 0.664. The rest is
    operator pushes without a visible reason.
+4. **Tried after the test (dev only, 12 Dec): more photos do not help.** 28 photos per camera instead of 14, same
+   reader and decision, held-out detectors: fills went down (227 / 212 / 201 at 4 / 6 / 8 agreeing readings, vs 232),
+   mean F3 0.550 / 0.542 / 0.537 vs 0.567, and at 4 readings two trusted tares were 2 and 3.3 kg off (safety gate
+   FAIL) and one operator push was filled. More frames of the same bottle add more misreads than agreements: the
+   bottleneck is the reader itself, not the amount of evidence. This supports point 2 (a reader trained on our print).
+   The frozen version stays the best; 13_32 was not scored again.
 
 ## One line for the slides
 
