@@ -48,6 +48,17 @@ the logfile has 120 rows, the last 4 have no bottle in the video and are not sco
   tare 50 % vs 49 to 57 %).
 - **Safety generalised fully:** 0 dangerous fills on dev and on the unseen recording, RMSdev 36 g (dev 17 to 31 g).
 
+### Which tare is the truth (checked against the video, 12 Dec)
+- The WS8 slide: "Dangerous fills = those filled with +500 gr. **Use lector tare as reference.**" Our scoring does
+  exactly that (`tarra`; Primagaz's `Pr_Tare_KG` only when `tarra` is '?'): 0 dangerous fills.
+- For RMSdev the slide allows "either lector or Primagaz". Against the lecturer's tare: **36 g**. Against Primagaz's
+  tare column: 888 g, but that comes from **one single bottle**: its printed tare is 16.0 kg (clearly visible on the
+  back-right camera; our reader read 16.0 five times, the lecturer also wrote 16.0), while Primagaz's register says
+  10.6 kg. A large cyan bottle cannot have a 10.6 kg tare: the register is wrong for that bottle. Without it, RMSdev
+  against Primagaz is 33 g. On 13_44 both columns gave 0 g.
+- Point for the report: "we compared the reference data with the video": 75 of 82 bottles with both tares agree
+  exactly; the one large disagreement is a Primagaz register error, not an AI error.
+
 ## 5. Reproducibility
 
 - Tag `13_32-freeze` = 6819416, frozen before 13_32 was opened (PR #162). Settings: 14 photos per camera, PP-OCRv6
