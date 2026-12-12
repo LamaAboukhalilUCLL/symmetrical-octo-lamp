@@ -64,7 +64,14 @@ the logfile has 120 rows, the last 4 have no bottle in the video and are not sco
    fills (I10). If yes: a visual guard-ring check is the next model.
 2. **A reader trained on our print.** Most "year not read" cases are garbled digits on a found print line; a larger
    off-the-shelf model raised F3 but caused a 3 kg misread (a dangerous fill), so a general model is not the answer:
-   fine-tune on our own crops, labelled automatically from the logfiles.
+   fine-tune on our own crops, labelled automatically from the logfiles. **Measured on dev (12 Dec, counts only):**
+   of 29,708 crops the reader finds a print line on 7,478; 3,818 of those contain the true tare and 3,526 the true
+   year. **1,691 line crops have the tare right but the year garbled:** the line is the right one and its correct
+   year is known from the logfile, so they are labelled training examples without any hand labelling. 477 of the 711
+   dev bottles have at least one such labelable line. Of the 146 bottles whose year the vote did not read (year known
+   in the logfile), 64 have a labelable line: the first target for a trained reader. Not done in time: it needs
+   line-crop export, training, and the full leave-one-out check with the safety gate (a misread tare is a dangerous
+   fill), estimated at several days.
 3. Ceiling analysis on dev: perfect year reading alone → 0.552, perfect tare → 0.590, both → 0.664. The rest is
    operator pushes without a visible reason.
 
